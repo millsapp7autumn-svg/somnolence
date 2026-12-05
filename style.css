@@ -201,8 +201,9 @@ margin: 12px;
 
 
 .scroll-box-middle{
-     width: 300px;       
-    height: 400px;      
+     width: 500px;       
+    height: 500px; 
+      
     overflow: auto;    
     border: ridge 5px white;
     background-color: transparent;
@@ -210,10 +211,7 @@ margin: 12px;
    display: grid;
    grid-template-columns: 27px 27px 1fr;
     border-radius: 10px;
-    margin-right: 10%; 
-    margin-top: 10%; 
-    margin-bottom: 10%; 
-    margin-left: 60%; 
+    margin: 15px;
          animation-name: floating;
     animation-duration: 5s;
     animation-iteration-count: infinite;
@@ -223,8 +221,9 @@ margin: 12px;
 
 
 .mini-scroll-1{
-     width: 259px;       
-    height: 356px;      
+     width: 439px;       
+    height: 456px; 
+    
     overflow: auto;    
     border: 5px rgba(97, 88, 91, 0.659) ; 
     border-style: ridge;
@@ -232,7 +231,8 @@ margin: 12px;
     padding: 10px; 
     margin: 0;
     display: inline-block;
-     
+     justify-content: center;
+     align-items: center;
 border-radius: 10px;
       box-shadow: inset 13px 0px 6px -10px rgb(66 66 66 / 20%), inset -13px 0px 6px -10px rgb(66 66 66 / 56%), inset 0px 13px 6px -10px #ffffff, inset 0px -13px 6px -10px rgb(66 66 66 / 38%);
     }
@@ -240,8 +240,8 @@ border-radius: 10px;
 
   .mini-scroll-2{
     background-color: rgba(90, 33, 56, 0.33) 8px;
-    width: 259px;
-    height: fit-content;
+    width: auto;
+    height: auto;
     display: inline-block;
     margin: 0;
     border: 1px solid transparent;
@@ -249,6 +249,7 @@ border-radius: 10px;
     text-shadow: #888 2px 4px 4px;
     letter-spacing: 1px;
     color: black;
+    
   } 
 
 .ytaudio{
@@ -352,28 +353,14 @@ border-radius: 10px;
 
 
 .urm-title{
-  border:  rgb(54, 20, 34) 8px;
-  margin: 0;
+  border:  black 3px groove;
+  margin: 20px;
+  padding: 10px 60px 10px 60px;
+  font-size: 1.6rem;
   letter-spacing: 5px;
-   color: black  ;
-  border-top-left-radius: 9px;
-  border-top-right-radius: 9px;
-
+   color: whitesmoke  ;
+  border-radius: 20px;
+display: inline-block;
+background-color: rgba(90, 33, 56, 0.33);
  
-}
-
-
- 
-.mediaimgs:hover{
- filter: saturate(0.7);
- transform: rotate(10deg);
-
-margin: 0;}
-
-.mediaimgs{
-  cursor: pointer;
-  filter: saturate(0);
-   width: 400px;
-  height: 550px;
-  display: inline-block;
 }
